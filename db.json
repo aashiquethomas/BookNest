@@ -1,0 +1,420 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "price": 299,
+      "originalPrice": 399,
+      "image": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+      "description": "A young shepherd travels from Spain to Egypt in search of treasure and learns to listen to his heart along the way. A gentle, inspiring fable about following your dreams."
+    },
+    {
+      "id": "2",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self-Help",
+      "price": 449,
+      "originalPrice": 699,
+      "image": "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg",
+      "description": "A practical guide to building good habits and breaking bad ones using tiny changes that add up to remarkable results over time."
+    },
+    {
+      "id": "3",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classics",
+      "price": 199,
+      "originalPrice": 299,
+      "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+      "description": "Set in the roaring twenties, this classic follows the mysterious millionaire Jay Gatsby and his obsession with the past and a lost love."
+    },
+    {
+      "id": "4",
+      "title": "1984",
+      "author": "George Orwell",
+      "category": "Classics",
+      "price": 249,
+      "originalPrice": 349,
+      "image": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+      "description": "A chilling vision of a future ruled by constant surveillance and propaganda, where even independent thought is a crime."
+    },
+    {
+      "id": "5",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Classics",
+      "price": 279,
+      "originalPrice": 399,
+      "image": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+      "description": "Seen through the eyes of young Scout Finch, this moving story tackles justice, prejudice and compassion in a small southern town."
+    },
+    {
+      "id": "6",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "category": "Non-Fiction",
+      "price": 499,
+      "originalPrice": 799,
+      "image": "https://covers.openlibrary.org/b/isbn/9780062316110-L.jpg",
+      "description": "A sweeping history of humankind, from the first humans to the modern age, and how our shared stories shaped the world."
+    },
+    {
+      "id": "7",
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "category": "Fantasy",
+      "price": 399,
+      "originalPrice": 499,
+      "image": "https://covers.openlibrary.org/b/isbn/9780590353427-L.jpg",
+      "description": "An orphan boy discovers he is a wizard and begins his first year at Hogwarts, where friendship and danger are waiting."
+    },
+    {
+      "id": "8",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "category": "Fantasy",
+      "price": 349,
+      "originalPrice": 499,
+      "image": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+      "description": "Bilbo Baggins leaves his comfortable home to join a company of dwarves on a quest to win back their treasure from a dragon."
+    },
+    {
+      "id": "9",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "category": "Classics",
+      "price": 149,
+      "originalPrice": 249,
+      "image": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+      "description": "Elizabeth Bennet and the proud Mr. Darcy must overcome first impressions in this witty tale of love, class and family."
+    },
+    {
+      "id": "10",
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "category": "Business",
+      "price": 299,
+      "originalPrice": 499,
+      "image": "https://covers.openlibrary.org/b/isbn/9781612680194-L.jpg",
+      "description": "Two fathers, two very different attitudes towards money. A beginner-friendly look at assets, liabilities and financial independence."
+    },
+    {
+      "id": "11",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "category": "Business",
+      "price": 349,
+      "originalPrice": 399,
+      "image": "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg",
+      "description": "Short, readable stories that show how behaviour, patience and luck matter more with money than raw intelligence."
+    },
+    {
+      "id": "12",
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "category": "Self-Help",
+      "price": 199,
+      "originalPrice": 299,
+      "image": "https://covers.openlibrary.org/b/isbn/9781585424337-L.jpg",
+      "description": "A long-time bestseller on goal setting, persistence and the mindset behind success."
+    },
+    {
+      "id": "13",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Technology",
+      "price": 899,
+      "originalPrice": 1299,
+      "image": "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
+      "description": "Learn how to write code that other people can read and maintain, with real examples of cleaning up messy programs."
+    },
+    {
+      "id": "14",
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt & David Thomas",
+      "category": "Technology",
+      "price": 999,
+      "originalPrice": 1399,
+      "image": "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg",
+      "description": "Timeless advice on becoming a better developer, from debugging habits to taking responsibility for your craft."
+    },
+    {
+      "id": "15",
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "category": "Self-Help",
+      "price": 399,
+      "originalPrice": 599,
+      "image": "https://covers.openlibrary.org/b/isbn/9781455586691-L.jpg",
+      "description": "Why focused, distraction-free work is becoming rare and valuable, and how to train yourself to do it."
+    },
+    {
+      "id": "16",
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "category": "Biography",
+      "price": 225,
+      "originalPrice": 300,
+      "image": "https://covers.openlibrary.org/b/isbn/9788173711466-L.jpg",
+      "description": "The autobiography of India's Missile Man, tracing his journey from a small town in Tamil Nadu to the country's highest office."
+    },
+    {
+      "id": "17",
+      "title": "Ikigai",
+      "author": "Héctor García & Francesc Miralles",
+      "category": "Self-Help",
+      "price": 299,
+      "originalPrice": 399,
+      "image": "https://covers.openlibrary.org/b/isbn/9780143130727-L.jpg",
+      "description": "The Japanese idea of a reason for being, and the simple daily habits of people who live long, happy lives."
+    },
+    {
+      "id": "18",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "category": "Science Fiction",
+      "price": 449,
+      "originalPrice": 599,
+      "image": "https://covers.openlibrary.org/b/isbn/9780441013593-L.jpg",
+      "description": "On the desert planet Arrakis, young Paul Atreides is pulled into a struggle over the most valuable substance in the universe."
+    },
+    {
+      "id": "19",
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "category": "Non-Fiction",
+      "price": 249,
+      "originalPrice": 349,
+      "image": "https://covers.openlibrary.org/b/isbn/9780807014295-L.jpg",
+      "description": "A psychiatrist reflects on surviving the concentration camps and on finding purpose even in the hardest circumstances."
+    },
+    {
+      "id": "20",
+      "title": "Zero to One",
+      "author": "Peter Thiel",
+      "category": "Business",
+      "price": 399,
+      "originalPrice": 599,
+      "image": "https://covers.openlibrary.org/b/isbn/9780804139298-L.jpg",
+      "description": "Notes on startups and building something truly new instead of copying what already works."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "bookId": 1,
+      "name": "Anjali",
+      "rating": 5,
+      "comment": "Short, simple and full of meaning. I finished it in one sitting.",
+      "date": "2026-10-02T10:15:00.000Z"
+    },
+    {
+      "id": "2",
+      "bookId": 1,
+      "name": "Rahul",
+      "rating": 4,
+      "comment": "A lovely read, a bit predictable but still inspiring.",
+      "date": "2026-10-05T14:20:00.000Z"
+    },
+    {
+      "id": "3",
+      "bookId": 2,
+      "name": "Meera",
+      "rating": 5,
+      "comment": "The two-minute rule changed my mornings. Highly recommended!",
+      "date": "2026-10-08T08:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "bookId": 2,
+      "name": "Arjun",
+      "rating": 5,
+      "comment": "Clear, practical and easy to apply.",
+      "date": "2026-10-11T19:45:00.000Z"
+    },
+    {
+      "id": "5",
+      "bookId": 2,
+      "name": "Sneha",
+      "rating": 4,
+      "comment": "Great ideas, though some chapters repeat the same point.",
+      "date": "2026-10-14T12:30:00.000Z"
+    },
+    {
+      "id": "6",
+      "bookId": 3,
+      "name": "Vishnu",
+      "rating": 4,
+      "comment": "Beautiful writing and a very sad ending.",
+      "date": "2026-10-16T09:10:00.000Z"
+    },
+    {
+      "id": "7",
+      "bookId": 4,
+      "name": "Fathima",
+      "rating": 5,
+      "comment": "Scarily relevant even today. Everyone should read this.",
+      "date": "2026-10-18T16:00:00.000Z"
+    },
+    {
+      "id": "8",
+      "bookId": 5,
+      "name": "Joseph",
+      "rating": 5,
+      "comment": "A timeless story told with so much heart.",
+      "date": "2026-10-19T11:25:00.000Z"
+    },
+    {
+      "id": "9",
+      "bookId": 6,
+      "name": "Karthik",
+      "rating": 5,
+      "comment": "Made me look at history in a completely new way.",
+      "date": "2026-10-21T18:05:00.000Z"
+    },
+    {
+      "id": "10",
+      "bookId": 6,
+      "name": "Divya",
+      "rating": 4,
+      "comment": "Fascinating, though a few parts felt opinionated.",
+      "date": "2026-10-22T07:50:00.000Z"
+    },
+    {
+      "id": "11",
+      "bookId": 7,
+      "name": "Nikhil",
+      "rating": 5,
+      "comment": "Pure magic. Read it again after ten years and loved it even more.",
+      "date": "2026-10-24T20:00:00.000Z"
+    },
+    {
+      "id": "12",
+      "bookId": 8,
+      "name": "Aswathy",
+      "rating": 5,
+      "comment": "A cosy adventure with unforgettable characters.",
+      "date": "2026-10-25T13:40:00.000Z"
+    },
+    {
+      "id": "13",
+      "bookId": 9,
+      "name": "Sana",
+      "rating": 4,
+      "comment": "Witty and romantic. The dialogue is a joy.",
+      "date": "2026-10-26T15:15:00.000Z"
+    },
+    {
+      "id": "14",
+      "bookId": 10,
+      "name": "Manoj",
+      "rating": 4,
+      "comment": "A good starting point for anyone new to personal finance.",
+      "date": "2026-10-27T09:35:00.000Z"
+    },
+    {
+      "id": "15",
+      "bookId": 11,
+      "name": "Revathi",
+      "rating": 5,
+      "comment": "Simple lessons that actually change how you spend and save.",
+      "date": "2026-10-28T17:20:00.000Z"
+    },
+    {
+      "id": "16",
+      "bookId": 11,
+      "name": "Faisal",
+      "rating": 5,
+      "comment": "Every chapter is a gem. Easily my favourite finance book.",
+      "date": "2026-10-29T10:00:00.000Z"
+    },
+    {
+      "id": "17",
+      "bookId": 13,
+      "name": "Gokul",
+      "rating": 5,
+      "comment": "Changed the way I name variables and write functions.",
+      "date": "2026-10-30T21:10:00.000Z"
+    },
+    {
+      "id": "18",
+      "bookId": 13,
+      "name": "Lakshmi",
+      "rating": 4,
+      "comment": "Great for beginners, though the examples are Java-heavy.",
+      "date": "2026-11-01T08:45:00.000Z"
+    },
+    {
+      "id": "19",
+      "bookId": 14,
+      "name": "Abhijith",
+      "rating": 5,
+      "comment": "Full of advice I still use every single day at work.",
+      "date": "2026-11-02T19:30:00.000Z"
+    },
+    {
+      "id": "20",
+      "bookId": 15,
+      "name": "Neha",
+      "rating": 4,
+      "comment": "Convincing ideas on focus. I now keep my phone away while studying.",
+      "date": "2026-11-03T06:55:00.000Z"
+    },
+    {
+      "id": "21",
+      "bookId": 16,
+      "name": "Sreejith",
+      "rating": 5,
+      "comment": "Truly inspiring. A story every student should read.",
+      "date": "2026-11-04T12:00:00.000Z"
+    },
+    {
+      "id": "22",
+      "bookId": 17,
+      "name": "Pooja",
+      "rating": 4,
+      "comment": "Calm, peaceful and a nice reminder to slow down.",
+      "date": "2026-11-05T14:10:00.000Z"
+    },
+    {
+      "id": "23",
+      "bookId": 18,
+      "name": "Adithya",
+      "rating": 5,
+      "comment": "Epic world-building. Worth the slow start.",
+      "date": "2026-11-06T22:30:00.000Z"
+    },
+    {
+      "id": "24",
+      "bookId": 19,
+      "name": "Maria",
+      "rating": 5,
+      "comment": "Short but deeply powerful. It stays with you.",
+      "date": "2026-11-07T07:20:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "customerName": "Aashique Thomas",
+      "phone": "6282442914",
+      "address": "CT Junction",
+      "items": [
+        {
+          "id": "11",
+          "title": "The Psychology of Money",
+          "price": 349,
+          "quantity": 1
+        }
+      ],
+      "subtotal": 349,
+      "shipping": 49,
+      "total": 398,
+      "status": "Placed",
+      "date": "2026-12-01T16:22:44.153Z",
+      "id": "XVT3EVIV0-A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
